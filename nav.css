@@ -1,0 +1,54 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #1F2A33;
+}
+
+.logo {
+    width: 90px;
+    height: auto;       
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;     
+}
+nav a {
+    color: #E1D6B5;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+nav a:hover {
+    background-color: #F59073;
+    color: #1F2A33;
+    border-radius: 5px;
+}
+#menu-toggle {
+    display: none;
+}
+.hamburger {
+    display:none;
+    font-size: 2rem;
+    color:#E1D6B5;
+    cursor: pointer;
+}
+@media screen and (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+    }
+
+    .mobile-menu {
+        display: none;
+    }
+
+}
